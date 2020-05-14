@@ -1,3 +1,3 @@
 Welcome to the hello-world wiki!
 
-HEre I jsut do some tests
+Here I'll just do some tests
